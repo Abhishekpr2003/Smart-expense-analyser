@@ -1,0 +1,12 @@
+pandas
+numpy
+xlrd
+seaborn
+matplotlib
+xlrd >= 2.0.1
+nbformat>=4.2.0
+plotly
+openpyxl
+dash
+dash==2.14.2
+dash_bootstrap_components
